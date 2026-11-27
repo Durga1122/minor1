@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#14281d" />
+      <stop offset="100%" stop-color="#05110b" />
+    </radialGradient>
+    <radialGradient id="apple" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#f26b5b" />
+      <stop offset="55%" stop-color="#b82925" />
+      <stop offset="100%" stop-color="#4e1010" />
+    </radialGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)" />
+  <path d="M320 120 Q332 76 356 64" stroke="#7c5638" stroke-width="10" fill="none" stroke-linecap="round" />
+  <ellipse cx="364" cy="90" rx="28" ry="14" transform="rotate(-24 364 90)" fill="#4d8b55" />
+  <path d="M320 132 C255 112 185 162 192 252 C198 338 256 392 316 382 C332 379 348 382 364 382 C424 392 458 334 452 248 C446 160 385 112 320 132 Z" fill="url(#apple)" />
+  <ellipse cx="272" cy="212" rx="34" ry="24" transform="rotate(-18 272 212)" fill="#3b1d12" opacity="0.82" />
+  <circle cx="266" cy="210" r="10" fill="#231009" opacity="0.9" />
+  <text x="24" y="452" fill="#8cd6ac" font-family="monospace" font-size="14">DEMO SEED SPECIMEN // MALUS DOMESTICA (GALA)</text>
+</svg>

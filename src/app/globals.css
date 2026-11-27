@@ -1,0 +1,161 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #0a1610;
+  --color-surface-dim: #0a1610;
+  --color-surface-bright: #2f3c35;
+  --color-surface-container-lowest: #05110b;
+  --color-surface-container-low: #121e18;
+  --color-surface-container: #16221c;
+  --color-surface-container-high: #202d26;
+  --color-surface-container-highest: #2b3830;
+  --color-surface-variant: #2b3830;
+  --color-background: #0a1610;
+  --color-on-background: #d8e6dc;
+  --color-on-surface: #d8e6dc;
+  --color-on-surface-variant: #c4c9b2;
+  --color-outline: #8e937e;
+  --color-outline-variant: #444938;
+  --color-primary: #ffffff;
+  --color-primary-fixed: #c8f169;
+  --color-primary-fixed-dim: #add450;
+  --color-primary-container: #c8f169;
+  --color-on-primary: #263500;
+  --color-on-primary-container: #516d00;
+  --color-on-primary-fixed: #151f00;
+  --color-on-primary-fixed-variant: #394d00;
+  --color-secondary: #8cd6ac;
+  --color-secondary-fixed: #a8f3c7;
+  --color-secondary-fixed-dim: #8cd6ac;
+  --color-secondary-container: #005737;
+  --color-on-secondary: #003822;
+  --color-on-secondary-container: #82cba2;
+  --color-tertiary: #ffffff;
+  --color-tertiary-fixed: #bfedd3;
+  --color-tertiary-fixed-dim: #a4d1b7;
+  --color-tertiary-container: #bfedd3;
+  --color-on-tertiary: #0b3726;
+  --color-on-tertiary-container: #436d58;
+  --color-error: #ffb4ab;
+  --color-error-container: #93000a;
+  --color-on-error: #690005;
+  --color-on-error-container: #ffdad6;
+
+  --font-headline: "Newsreader", Georgia, serif;
+  --font-body: "Space Mono", monospace;
+  --font-label: "JetBrains Mono", monospace;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --spacing-space-xs: 0.25rem;
+  --spacing-space-sm: 0.5rem;
+  --spacing-space-md: 1rem;
+  --spacing-space-lg: 1.5rem;
+  --spacing-space-xl: 2.5rem;
+  --spacing-gutter: 1rem;
+  --spacing-gutter-lg: 1.5rem;
+  --spacing-margin: 1.5rem;
+  --spacing-margin-mobile: 1rem;
+}
+
+@layer base {
+  html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #0a1610;
+    color: #d8e6dc;
+    font-family: var(--font-body);
+  }
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #05110b;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #202d26;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #c8f169;
+  }
+}
+
+/* Custom font utilities matching Stitch designs */
+.font-headline-xl {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 48px;
+  line-height: 56px;
+  letter-spacing: -0.02em;
+}
+.font-headline-lg {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 36px;
+  line-height: 44px;
+  letter-spacing: -0.015em;
+}
+.font-headline-md {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0em;
+}
+.font-headline-sm {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: 0em;
+}
+.font-body-lg {
+  font-family: 'Space Mono', monospace;
+  font-size: 15px;
+  line-height: 24px;
+  letter-spacing: -0.01em;
+}
+.font-body-md {
+  font-family: 'Space Mono', monospace;
+  font-size: 13px;
+  line-height: 20px;
+  letter-spacing: 0em;
+}
+.font-body-sm {
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  line-height: 16px;
+  letter-spacing: 0.01em;
+}
+.font-label-lg {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.08em;
+}
+.font-label-md {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  line-height: 14px;
+  letter-spacing: 0.1em;
+}
+.font-label-sm {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 9px;
+  line-height: 12px;
+  letter-spacing: 0.12em;
+}
+
+@keyframes scanner {
+  0% { transform: translateY(0%); opacity: 0; }
+  15% { opacity: 0.9; }
+  85% { opacity: 0.9; }
+  100% { transform: translateY(380px); opacity: 0; }
+}
+
+@keyframes laserSweep {
+  0% { top: 15%; opacity: 0.8; }
+  50% { top: 85%; opacity: 1; }
+  100% { top: 15%; opacity: 0.8; }
+}
+
+.animate-laser {
+  animation: laserSweep 3.5s ease-in-out infinite;
+}

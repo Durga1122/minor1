@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#14281d" />
+      <stop offset="100%" stop-color="#05110b" />
+    </radialGradient>
+    <radialGradient id="orange" cx="38%" cy="34%" r="62%">
+      <stop offset="0%" stop-color="#ffbe55" />
+      <stop offset="55%" stop-color="#e97917" />
+      <stop offset="100%" stop-color="#8b3b06" />
+    </radialGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)" />
+  <circle cx="320" cy="245" r="132" fill="url(#orange)" />
+  <circle cx="320" cy="118" r="10" fill="#5e7f3a" />
+  <ellipse cx="275" cy="295" rx="36" ry="20" transform="rotate(14 275 295)" fill="#8d7e30" opacity="0.58" />
+  <text x="24" y="452" fill="#8cd6ac" font-family="monospace" font-size="14">DEMO SEED SPECIMEN // CITRUS SINENSIS (VALENCIA)</text>
+</svg>

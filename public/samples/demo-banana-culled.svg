@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#14281d" />
+      <stop offset="100%" stop-color="#05110b" />
+    </radialGradient>
+    <linearGradient id="banana" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8e05c" />
+      <stop offset="70%" stop-color="#d4ad2a" />
+      <stop offset="100%" stop-color="#7c5b14" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)" />
+  <path d="M170 295 C235 375 395 365 468 205 C486 168 478 134 454 126 C430 175 365 280 232 278 C195 277 162 272 170 295 Z" fill="url(#banana)" />
+  <ellipse cx="456" cy="144" rx="22" ry="14" transform="rotate(-35 456 144)" fill="#3b2614" opacity="0.85" />
+  <text x="24" y="452" fill="#8cd6ac" font-family="monospace" font-size="14">DEMO SEED SPECIMEN // MUSA ACUMINATA (CAVENDISH)</text>
+</svg>

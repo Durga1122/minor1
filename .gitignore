@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+
+# Keep large trained model weights and dataset archives out of Git
+*.pth
+*.pt
+*.zip
+cleaned_dataset/
+cleaned_images/
+fruit_dataset_raw/
+step3_cleaned_dataset/
+RawRipe-main/
